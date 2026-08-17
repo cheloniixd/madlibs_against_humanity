@@ -1,3 +1,5 @@
+
+
 # Madlibs Against Humanity
 
 [Live Link](https://madlibsagainsthumanity.herokuapp.com/#/)
@@ -28,7 +30,7 @@ Welcome to Madlibs Against Humanity, a place where users can create and review m
 
 - Duncan Murchison
   - [Personal Website](https://dmurchison.github.io/portfolio_site/#/)
-  - [Github](https://github.com/shlacker2020)
+  - [Github](https://github.com/dmurchison)
 - Mike Hollander
   - [Github](https://github.com/Charrs-Barwin)
 - Naran Ivanchukov
